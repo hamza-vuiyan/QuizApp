@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox alignment="CENTER" prefHeight="400.0" prefWidth="600.0" spacing="20.0" styleClass="result-container" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.quizapp.controller.ResultController">
+   <children>
+      <Label styleClass="title" text="Quiz Results" />
+      
+      <VBox alignment="CENTER" spacing="15.0" styleClass="result-details">
+         <children>
+            <Label fx:id="studentNameLabel" styleClass="student-name" text="Student: Name (ID)" />
+            <Label fx:id="scoreLabel" styleClass="score-text" text="Score: 0 / 2" />
+            <Label fx:id="percentageLabel" styleClass="percentage-text" text="Percentage: 0%" />
+            <Label fx:id="messageLabel" styleClass="message-text" text="Result message" />
+         </children>
+      </VBox>
+      
+      <HBox alignment="CENTER" spacing="20.0" styleClass="button-container">
+         <children>
+            <Button fx:id="restartButton" onAction="#handleRestart" prefHeight="40.0" prefWidth="120.0" styleClass="primary-button" text="Take Again" />
+            <Button fx:id="exitButton" onAction="#handleExit" prefHeight="40.0" prefWidth="120.0" styleClass="secondary-button" text="Exit" />
+         </children>
+      </HBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
